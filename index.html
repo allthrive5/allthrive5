@@ -412,6 +412,7 @@
     .portfolio-grid {
       display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;
     }
+    .portfolio-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .portfolio-card {
       display: block; text-decoration: none;
       border: 1px solid var(--at-line); padding: 2rem;
@@ -421,8 +422,6 @@
     .portfolio-card:hover { transform: translateY(-2px); background: var(--at-cream); }
     .portfolio-card--fund { border-left: 3px solid var(--at-orange); }
     .portfolio-card--fund:hover { border-color: var(--at-orange); }
-    .portfolio-card--trust { border-left: 3px solid #2D2D4D; }
-    .portfolio-card--trust:hover { border-left-color: #2D2D4D; border-color: #2D2D4D; }
     .portfolio-card--bien { border-left: 3px solid var(--at-orange); }
     .portfolio-card--bien:hover { border-color: var(--at-orange); }
     .portfolio-card--iconsult { border-left: 3px solid var(--at-chocolate); }
@@ -436,7 +435,6 @@
       font-weight: 500; padding: 0.25rem 0.75rem;
     }
     .portfolio-badge--fund   { background: rgba(226,122,42,0.1); color: var(--at-orange); }
-    .portfolio-badge--trust  { background: rgba(45,45,77,0.08); color: #2D2D4D; }
     .portfolio-badge--bien   { background: rgba(226,122,42,0.1); color: var(--at-orange); }
     .portfolio-badge--iconsult { background: rgba(74,64,56,0.08); color: var(--at-chocolate); }
     .portfolio-arrow { font-size: 1rem; color: var(--at-steel); }
@@ -446,7 +444,6 @@
       color: var(--at-chocolate); margin-bottom: 0.75rem; line-height: 1.1;
     }
     .portfolio-card--fund .portfolio-card-name span  { color: var(--at-orange); }
-    .portfolio-card--trust .portfolio-card-name span { color: #2D2D4D; }
     .portfolio-card--bien .portfolio-card-name span  { color: var(--at-orange); }
     .portfolio-card--iconsult .portfolio-card-name span { color: var(--at-chocolate); }
     .portfolio-card-desc {
@@ -678,7 +675,6 @@
       <ul class="nav-dropdown-menu">
         <div class="nav-dropdown-menu-inner">
           <li><a href="filterplus.html" target="_blank" rel="noopener noreferrer">Filter+ Fund Management ↗</a></li>
-          <li><a href="https://www.theobsidian.co/" target="_blank" rel="noopener noreferrer">Obsidian Management ↗</a></li>
           <li><a href="https://bienandbeyond.com/" target="_blank" rel="noopener noreferrer">Bien &amp; Beyond ↗</a></li>
           <li><a href="https://iconsultant.vercel.app/" target="_blank" rel="noopener noreferrer">iConsultant ↗</a></li>
         </div>
@@ -697,7 +693,6 @@
   <a href="#services" class="mobile-link">Services</a>
   <div class="mobile-section-label">Portfolio Companies</div>
   <a href="filterplus.html" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-portfolio">Filter+ Fund Management ↗</a>
-  <a href="https://www.theobsidian.co/" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-portfolio">Obsidian Management ↗</a>
   <a href="https://bienandbeyond.com/" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-portfolio">Bien &amp; Beyond ↗</a>
   <a href="https://iconsultant.vercel.app/" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-portfolio">iConsultant ↗</a>
   <a href="#contact" class="mobile-link">Contact</a>
@@ -862,15 +857,6 @@
         <h3 class="portfolio-card-name">Filter+</h3>
         <p class="portfolio-card-desc">A licensed fund management company based in Ho Chi Minh City, Vietnam. Filter+ identifies, evaluates and structures high-potential investment opportunities across Vietnam's key growth sectors — bridging international capital with rigorously validated local assets.</p>
         <div class="portfolio-card-meta">Ho Chi Minh City, Vietnam · Licensed Fund Manager</div>
-      </a>
-      <a href="https://www.theobsidian.co/" target="_blank" rel="noopener noreferrer" class="portfolio-card portfolio-card--trust">
-        <div class="portfolio-card-header">
-          <div class="portfolio-badge portfolio-badge--trust">Trust Services</div>
-          <span class="portfolio-arrow">↗</span>
-        </div>
-        <h3 class="portfolio-card-name">Obsidian Management</h3>
-        <p class="portfolio-card-desc">A licensed trust and wealth solutions provider based in Hong Kong. Obsidian delivers tailored fiduciary, corporate structuring, and asset protection services to institutions, entrepreneurs, and families — with discretion and international-grade rigour.</p>
-        <div class="portfolio-card-meta">Hong Kong · Licensed Trust &amp; Wealth Solutions</div>
       </a>
       <a href="https://bienandbeyond.com/" target="_blank" rel="noopener noreferrer" class="portfolio-card portfolio-card--bien">
         <div class="portfolio-card-header">
